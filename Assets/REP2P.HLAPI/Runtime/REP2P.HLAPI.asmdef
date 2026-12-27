@@ -1,0 +1,16 @@
+{
+    "name": "REP2P.HLAPI",
+    "rootNamespace": "REP2P.HLAPI",
+    "references": [
+        "GUID:df637ab479a6f074a906317089447c83"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
